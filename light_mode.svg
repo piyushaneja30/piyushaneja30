@@ -36,33 +36,46 @@ text, tspan {white-space: pre;}
 <text x="492" y="31" text-anchor="middle" fill="#57606a" font-size="14px">piyush@rimo: ~ (zsh)</text>
 <text x="25" y="86" fill="#24292f"><tspan class="host">piyush@rimo</tspan><tspan class="cc"> ~ %</tspan> <tspan class="type" style="animation-delay:0.15s">n</tspan><tspan class="type" style="animation-delay:0.24s">e</tspan><tspan class="type" style="animation-delay:0.33s">o</tspan><tspan class="type" style="animation-delay:0.42s">f</tspan><tspan class="type" style="animation-delay:0.51s">e</tspan><tspan class="type" style="animation-delay:0.60s">t</tspan><tspan class="type" style="animation-delay:0.69s">c</tspan><tspan class="type" style="animation-delay:0.78s">h</tspan></text>
 <g class="out">
-<text x="25" y="132" fill="#24292f" class="ascii">
-<tspan x="25" y="132"> </tspan>
-<tspan x="25" y="152">              ;ljxmmmkfi;</tspan>
-<tspan x="25" y="172">             fp#@%#%#@#%#f</tspan>
-<tspan x="25" y="192">           !p@##@@@@@@@@@p</tspan>
-<tspan x="25" y="212">           j@@@@#%#%pbb@@b;</tspan>
-<tspan x="25" y="232">           l@@qkl||!;!~k@#~</tspan>
-<tspan x="25" y="252">            %pi~;    ;!i@q</tspan>
-<tspan x="25" y="272">            xmii~; :!~|lbi</tspan>
-<tspan x="25" y="292">            kmmwpqmwqwxkmi</tspan>
-<tspan x="25" y="312">            fttftk!jtflltl</tspan>
-<tspan x="25" y="332">            li~;!i:|~;!~t|</tspan>
-<tspan x="25" y="352">            |k|~|kpqi~~lw;</tspan>
-<tspan x="25" y="372">             qqwbqxmppmbk</tspan>
-<tspan x="25" y="392">             |@@%qwwp#@@l</tspan>
-<tspan x="25" y="412">             j%@@@b%@@@%@j</tspan>
-<tspan x="25" y="432">         ~txp@pw%@@@@%wx@@qki;</tspan>
-<tspan x="25" y="452">     :lxb@@@@@#kxwqqwkfp@#@@@#pk|</tspan>
-<tspan x="25" y="472">   :x%@@@@@@#@@qltfftij@###@@@@@@w:</tspan>
-<tspan x="25" y="492">   w@@#######@@@f;~~!i%@###@###@@@m</tspan>
-<tspan x="25" y="512">  ~@@@####@@@@@@#| :l%@@@@@@###@@@@i</tspan>
-<tspan x="25" y="532">  w@@@@###@@@@@@@%fx#@@@@@@@###@@@@q</tspan>
-<tspan x="25" y="552"> ;#@@@@#####@@@@@@@@@@@@#######@@@@@|</tspan>
-<tspan x="25" y="572"> f@@@@@#########@@@@@@#######@@@@@@@w</tspan>
-<tspan x="25" y="592"> b@@@@@@@@@@###@@@@@########@@@@@@@@@!</tspan>
-<tspan x="25" y="612">|@@@@@@@@@@@@@@@@@@@@######@@@@@@@@@@x</tspan>
-<tspan x="25" y="632">w@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#</tspan>
+<text x="25" y="192" fill="#24292f" class="ascii" font-size="8px">
+<tspan x="25" y="192" textLength="360" lengthAdjust="spacingAndGlyphs">                                   _-------_.                                   </tspan>
+<tspan x="25" y="201.8" textLength="360" lengthAdjust="spacingAndGlyphs">                              ._--oooooooooooooxu-_.                            </tspan>
+<tspan x="25" y="211.6" textLength="360" lengthAdjust="spacingAndGlyphs">                            \\oo@@@@@@@@@oo@@@@@oo@@@/                          </tspan>
+<tspan x="25" y="221.4" textLength="360" lengthAdjust="spacingAndGlyphs">                          \\o@oo@@@@@@@@@@@@@@@@@@@@@@|                         </tspan>
+<tspan x="25" y="231.2" textLength="360" lengthAdjust="spacingAndGlyphs">                        \\@@@@@@@@@@@@@@@@@@@@@@@@@@@@|                         </tspan>
+<tspan x="25" y="241" textLength="360" lengthAdjust="spacingAndGlyphs">                        |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|.                        </tspan>
+<tspan x="25" y="250.8" textLength="360" lengthAdjust="spacingAndGlyphs">                        |@@@@@@@@@oUwUU@Ue----5w$@@@@@o|                        </tspan>
+<tspan x="25" y="260.6" textLength="360" lengthAdjust="spacingAndGlyphs">                        |@@@@@owwx=::::::::::::::[@@@@@|                        </tspan>
+<tspan x="25" y="270.4" textLength="360" lengthAdjust="spacingAndGlyphs">                         |@@@Ijjj:::        ::::::|@@@|                         </tspan>
+<tspan x="25" y="280.2" textLength="360" lengthAdjust="spacingAndGlyphs">                         |@@|j:::::         ::::::|@@|                          </tspan>
+<tspan x="25" y="290" textLength="360" lengthAdjust="spacingAndGlyphs">                          @@|j:::::         :::::j|@@|                          </tspan>
+<tspan x="25" y="299.8" textLength="360" lengthAdjust="spacingAndGlyphs">                          |opuooooogggg-gggopnnnxxgZU:                          </tspan>
+<tspan x="25" y="309.6" textLength="360" lengthAdjust="spacingAndGlyphs">                         ognpoogpooooopVoooq@oqggxxj|j:                         </tspan>
+<tspan x="25" y="319.4" textLength="360" lengthAdjust="spacingAndGlyphs">                         |qjq:vnnvnvvo( |pvvnIv==|]:||                          </tspan>
+<tspan x="25" y="329.2" textLength="360" lengthAdjust="spacingAndGlyphs">                         |ijj(_::::_|\   /;:::::_=:j|:                          </tspan>
+<tspan x="25" y="339" textLength="360" lengthAdjust="spacingAndGlyphs">                          ||j:::::::|_::\_j:::::::j|p:                          </tspan>
+<tspan x="25" y="348.8" textLength="360" lengthAdjust="spacingAndGlyphs">                          |gjj::::::|qoooo|::::::ji\|:                          </tspan>
+<tspan x="25" y="358.6" textLength="360" lengthAdjust="spacingAndGlyphs">                           |ogujugggo@@QQogggujjxgo@|                           </tspan>
+<tspan x="25" y="368.4" textLength="360" lengthAdjust="spacingAndGlyphs">                           |@@@oo@@ooUVe5$oo@@oo@@@|                            </tspan>
+<tspan x="25" y="378.2" textLength="360" lengthAdjust="spacingAndGlyphs">                            [@@@@@ooogggggooo@@@@@@|                            </tspan>
+<tspan x="25" y="388" textLength="360" lengthAdjust="spacingAndGlyphs">                             |@@@@@@@ooooo@@@@@@@@@/_                           </tspan>
+<tspan x="25" y="397.8" textLength="360" lengthAdjust="spacingAndGlyphs">                           \\@po@@@@@@@@@@@@@@@@@@@@@//                         </tspan>
+<tspan x="25" y="407.6" textLength="360" lengthAdjust="spacingAndGlyphs">                       _--g@@@poo@@@@@@@@@@@@@@ooxo@@@@/--.                     </tspan>
+<tspan x="25" y="417.4" textLength="360" lengthAdjust="spacingAndGlyphs">                 \--g@@@@@@@@@@xooo@@@@@@@@@oooxxx@@@@@@@@@@g--_.               </tspan>
+<tspan x="25" y="427.2" textLength="360" lengthAdjust="spacingAndGlyphs">            \-gg@@@@@@@@@@@@@@@gxxxooooooooooxxxx@@@@@@@@@@@@@@@@@/-,           </tspan>
+<tspan x="25" y="437" textLength="360" lengthAdjust="spacingAndGlyphs">         __o@@@@@@@@@@@@@@@@@@@@pxxxxxxxxxxxxjjj|@@@@@@@@@@@@@@@@@@@@@/         </tspan>
+<tspan x="25" y="446.8" textLength="360" lengthAdjust="spacingAndGlyphs">       \@@@@@@@@@@@@@@@@@@@@@@@@@yjjjjjjjjjjj::g@@@@@@@@@@@@@@@@@@@@@@@@/       </tspan>
+<tspan x="25" y="456.6" textLength="360" lengthAdjust="spacingAndGlyphs">      _@@@@@@@@@@@@@@@@@@@@@@@@@@@/::::::::::\\@@@@@@@@@@@@@@@@@@@@@@@@@@/      </tspan>
+<tspan x="25" y="466.4" textLength="360" lengthAdjust="spacingAndGlyphs">      |@@@@@@@@@@@@@@@@@@@@@@@@@@@@/::::::::\@@@@@@@@@@@@@@@@@@@@@@@@@@@@o,     </tspan>
+<tspan x="25" y="476.2" textLength="360" lengthAdjust="spacingAndGlyphs">     |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@/:::::\\@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|     </tspan>
+<tspan x="25" y="486" textLength="360" lengthAdjust="spacingAndGlyphs">    |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@/-u-g@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|    </tspan>
+<tspan x="25" y="495.8" textLength="360" lengthAdjust="spacingAndGlyphs">    |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@g@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@||   </tspan>
+<tspan x="25" y="505.6" textLength="360" lengthAdjust="spacingAndGlyphs">   |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|   </tspan>
+<tspan x="25" y="515.4" textLength="360" lengthAdjust="spacingAndGlyphs">   |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|  </tspan>
+<tspan x="25" y="525.2" textLength="360" lengthAdjust="spacingAndGlyphs">  |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|  </tspan>
+<tspan x="25" y="535" textLength="360" lengthAdjust="spacingAndGlyphs">  |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@| </tspan>
+<tspan x="25" y="544.8" textLength="360" lengthAdjust="spacingAndGlyphs"> |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@||</tspan>
+<tspan x="25" y="554.6" textLength="360" lengthAdjust="spacingAndGlyphs"> |@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|</tspan>
+<tspan x="25" y="564.4" textLength="360" lengthAdjust="spacingAndGlyphs">|@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
 </text>
 <text x="400" y="118" fill="#24292f">
 <tspan x="400" y="118"><tspan class="host">piyush@rimo</tspan> ─────────────────────────────────────────────</tspan>
