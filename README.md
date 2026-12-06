@@ -2,8 +2,6 @@
 
 **Software Engineer at [Rimo LLC](https://rimo.app), Tokyo.**
 
-> *"Life is all about the choices we make."*
-
 ## Experience
 
 | When | Role | Company |
@@ -15,3 +13,7 @@
 ## Find me
 
 [Portfolio](https://piyushaneja.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/piyush-aneja/) · [Email](mailto:piyushanejaansh@gmail.com)
+
+---
+
+<p align="center"><i>"Life is all about the choices we make."</i></p>
